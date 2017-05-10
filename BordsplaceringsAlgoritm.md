@@ -1,7 +1,15 @@
 (Detta är så jag minns algoritmen, variabelnamnen kan variera i koden.)
+
 I algoritmen gör man det enkelt för sig och tänker sig att alla bord sitter ihop i ett enda långbord.
 Till detta långbord har vi två listor av sittande gäster, en för varje sida bordet. 
 List leftSide, list rightSide.
+
+
+### Krav
+De kraven vi fick 2016 var;
+- Bordsplacera främst efter att det ska vara jämnt mellan företagare och studenter.
+- Se gärna till att studenter sitter med företag som är intressanta för dem.
+- Sist Bordsplacera efter varannan tjej och kille. 
 
 ### Initial data
 Vi har 4 typer av gäster: 
