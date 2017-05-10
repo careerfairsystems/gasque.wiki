@@ -5,11 +5,14 @@ Till detta långbord har vi två listor av sittande gäster, en för varje sida 
 List leftSide, list rightSide.
 
 
+Info från gasque-ansvarig;
+https://docs.google.com/document/d/1Ar0729IQRg6hSZ8zWHOKdplD9ZTpVoIj3T_gQHDztSg/edit#
+
 ### Krav
-De kraven vi fick 2016 var;
-- Bordsplacera främst efter att det ska vara jämnt mellan företagare och studenter.
-- Se gärna till att studenter sitter med företag som är intressanta för dem.
-- Sist Bordsplacera efter varannan tjej och kille. 
+Prioriteringslista på bordsplacering:
+1. Företagsrepresentant relevant för student (T.ex. rep från Tetra Pak som sitter brevid student från M)
+2. Företagsrepresentant – Student (varannann)
+3. (Kostym/klänning (alltid en kostym på vänstra kanten av ett bord)) KOMMER BLI SVÅRT DÅ FÖRETAG INTE FYLLER I REPRESENANTNAMN SOM DE SKA
 
 ### Initial data
 Vi har 4 typer av gäster: 
